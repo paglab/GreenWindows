@@ -1,0 +1,5 @@
+model,validation_protocol,n,r_squared,rmse,mae
+Leaf ASD - GBM_3,random row-wise 5-fold CV,144,0.5875688791,0.5631773230,0.4658568963
+Canopy ASD - GLM,random row-wise 5-fold CV,144,0.0752142472,0.8433153590,0.7075138567
+Sentinel-2 raw bands - PLS,grouped CV by site-field,48,0.292,0.738,0.639
+Sentinel-2 + PROSAIL-PRO - PLS,grouped CV by site-field,48,0.461,0.644,0.556

@@ -1,0 +1,13 @@
+Cultivar,Treatment,Total_N_kg_ha,Grain_yield_dt_ha,Protein_percent
+Apache,Precision recommendation,155,64.0831007752,11.2193742119
+Filon,Precision recommendation,173,65.0529310013,12.6074076216
+Absalon,Precision recommendation,151,73.0956072351,11.5853364575
+Alpval,Precision recommendation,175,67.2091731266,13.4616726728
+Diaval,Precision recommendation,179,43.9546046512,17.7199508626
+Montalbano,Precision recommendation,147,72.7744186047,12.3981952169
+Apache,Farmer practice,215,69.2468217054,12.5742
+Filon,Farmer practice,215,67.6240630406,13.6458
+Absalon,Farmer practice,215,63.6137356653,12.8994511857
+Alpval,Farmer practice,215,77.2716795866,14.3960466752
+Diaval,Farmer practice,215,45.9718449612,17.7409173066
+Montalbano,Farmer practice,215,65.9454521964,16.2507
