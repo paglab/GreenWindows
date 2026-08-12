@@ -65,3 +65,6 @@ The ASD metrics use random row-wise five-fold H2O cross-validation of 144
 point observations. The satellite metrics use 48 plot-date records with
 site-field grouped folds. The four-panel chart is therefore a model summary,
 not a strictly identical-fold comparison.
+
+* Note
+The dataset includes a combined field dataset from two projects Greenwindows (2021-2023) and LiveSen-MAP (2023-2026). 
