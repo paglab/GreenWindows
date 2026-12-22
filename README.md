@@ -1,5 +1,13 @@
 # Four-model nitrate prediction package
 
+## Citation
+
+If you use this code or data, please cite:
+
+Bai D., Li D., Mokhtari A., Xu X. & Yu K. (in press). A satellite based
+physics-informed AI framework for optimizing winter wheat nitrogen
+recommendations. *npj Sustainable Agriculture* (accepted December 2026).
+
 ## Final model selection
 
 1. **Leaf ASD:** user-selected H2O `GBM_3` model.
